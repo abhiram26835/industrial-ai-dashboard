@@ -1,0 +1,11 @@
+streamlit>=1.40
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+plotly
+openpyxl
+pyarrow
+requests
+torch
